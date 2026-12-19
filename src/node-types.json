@@ -190,6 +190,10 @@
         "named": true
       },
       {
+        "type": "trait_family_type",
+        "named": true
+      },
+      {
         "type": "tuple_type",
         "named": true
       }
@@ -9573,6 +9577,21 @@
     }
   },
   {
+    "type": "trait_family_type",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "trait_ref",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "trait_item_list",
     "named": true,
     "fields": {},
@@ -11450,6 +11469,10 @@
   },
   {
     "type": "?",
+    "named": false
+  },
+  {
+    "type": "Constraint",
     "named": false
   },
   {
