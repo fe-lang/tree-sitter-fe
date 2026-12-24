@@ -90,6 +90,10 @@
         "named": true
       },
       {
+        "type": "quote_splice",
+        "named": true
+      },
+      {
         "type": "record_pattern",
         "named": true
       },
@@ -166,6 +170,18 @@
         "named": true
       },
       {
+        "type": "call_type",
+        "named": true
+      },
+      {
+        "type": "if_expression",
+        "named": true
+      },
+      {
+        "type": "match_expression",
+        "named": true
+      },
+      {
         "type": "mode_type",
         "named": true
       },
@@ -183,6 +199,10 @@
       },
       {
         "type": "qualified_path_type",
+        "named": true
+      },
+      {
+        "type": "quote_splice",
         "named": true
       },
       {
@@ -289,6 +309,14 @@
         },
         {
           "type": "qualified_path_expression",
+          "named": true
+        },
+        {
+          "type": "quote_expression",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
           "named": true
         },
         {
@@ -427,6 +455,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -562,6 +598,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -719,6 +763,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -863,6 +915,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -1001,6 +1061,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -1064,6 +1132,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -1264,6 +1336,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -1487,6 +1567,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -1675,6 +1763,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -1816,6 +1912,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -2035,6 +2139,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -2122,6 +2234,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -2220,6 +2336,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -2392,6 +2516,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -2433,6 +2565,33 @@
           }
         ]
       }
+    }
+  },
+  {
+    "type": "call_type",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "call_arg_list",
+          "named": true
+        },
+        {
+          "type": "generic_arg_list",
+          "named": true
+        },
+        {
+          "type": "path_type",
+          "named": true
+        },
+        {
+          "type": "qualified_path_type",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -2543,6 +2702,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -2687,6 +2854,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -2899,6 +3074,10 @@
             "named": true
           },
           {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "scoped_path",
             "named": true
           },
@@ -3087,6 +3266,10 @@
             "named": true
           },
           {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "scoped_path",
             "named": true
           },
@@ -3220,6 +3403,10 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -3428,6 +3615,10 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -3567,6 +3758,10 @@
             "named": true
           },
           {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -3768,6 +3963,10 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -3911,6 +4110,10 @@
             "named": true
           },
           {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -4051,6 +4254,10 @@
             "named": true
           },
           {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -4100,6 +4307,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -4211,6 +4422,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -4262,6 +4481,10 @@
           "named": true
         },
         {
+          "type": "uses_clause",
+          "named": true
+        },
+        {
           "type": "visibility",
           "named": true
         }
@@ -4293,6 +4516,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       },
@@ -4323,6 +4550,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -4369,6 +4600,10 @@
       "types": [
         {
           "type": "attribute_list",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
           "named": true
         },
         {
@@ -4436,6 +4671,10 @@
           "named": true
         },
         {
+          "type": "quote_splice",
+          "named": true
+        },
+        {
           "type": "recv_arm",
           "named": true
         }
@@ -4462,6 +4701,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -4583,6 +4826,14 @@
           "named": true
         },
         {
+          "type": "quote_expression",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
+          "named": true
+        },
+        {
           "type": "range_expression",
           "named": true
         },
@@ -4632,6 +4883,10 @@
         {
           "type": "function_definition",
           "named": true
+        },
+        {
+          "type": "quote_splice",
+          "named": true
         }
       ]
     }
@@ -4650,6 +4905,10 @@
           },
           {
             "type": "integer_literal",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -4748,6 +5007,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -4945,6 +5212,10 @@
             "named": true
           },
           {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -5015,6 +5286,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       },
@@ -5082,6 +5357,10 @@
         },
         {
           "type": "infer_generic_arg",
+          "named": true
+        },
+        {
+          "type": "kind_generic_arg",
           "named": true
         },
         {
@@ -5252,6 +5531,10 @@
             "named": true
           },
           {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -5355,6 +5638,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -5466,6 +5753,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -5538,6 +5833,10 @@
         {
           "type": "impl_const_item",
           "named": true
+        },
+        {
+          "type": "quote_splice",
+          "named": true
         }
       ]
     }
@@ -5548,10 +5847,20 @@
     "fields": {
       "body": {
         "multiple": false,
-        "required": true,
+        "required": false,
         "types": [
           {
             "type": "trait_item_list",
+            "named": true
+          }
+        ]
+      },
+      "derive_provider": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "with_provider",
             "named": true
           }
         ]
@@ -5697,6 +6006,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -5832,6 +6149,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -6069,6 +6394,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -6119,6 +6452,21 @@
     "children": {
       "multiple": true,
       "required": false,
+      "types": [
+        {
+          "type": "kind_bound",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "kind_generic_arg",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
       "types": [
         {
           "type": "kind_bound",
@@ -6223,6 +6571,10 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -6389,6 +6741,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -6616,6 +6976,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -6786,6 +7154,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -6849,6 +7225,10 @@
       "types": [
         {
           "type": "match_arm",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
           "named": true
         }
       ]
@@ -6952,6 +7332,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -7096,6 +7484,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -7250,6 +7646,10 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -7428,6 +7828,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -7485,12 +7893,26 @@
     "type": "mod_definition",
     "named": true,
     "fields": {
+      "generate_provider": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "with_provider",
+            "named": true
+          }
+        ]
+      },
       "name": {
         "multiple": false,
         "required": true,
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -7510,6 +7932,10 @@
         },
         {
           "type": "inner_attribute_list",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
           "named": true
         },
         {
@@ -7642,6 +8068,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -7739,6 +8173,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       }
@@ -7753,6 +8191,10 @@
         },
         {
           "type": "msg_variant",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
           "named": true
         },
         {
@@ -7772,6 +8214,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -7803,6 +8249,25 @@
     }
   },
   {
+    "type": "msg_variant_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "msg_variant",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "msg_variant_params",
     "named": true,
     "fields": {},
@@ -7810,6 +8275,14 @@
       "multiple": true,
       "required": false,
       "types": [
+        {
+          "type": "attribute_list",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
+          "named": true
+        },
         {
           "type": "record_field_def",
           "named": true
@@ -7881,6 +8354,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       },
@@ -7934,6 +8411,10 @@
       "types": [
         {
           "type": "parameter",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
           "named": true
         }
       ]
@@ -8032,6 +8513,14 @@
           "named": true
         },
         {
+          "type": "quote_expression",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
+          "named": true
+        },
+        {
           "type": "range_expression",
           "named": true
         },
@@ -8067,6 +8556,21 @@
     }
   },
   {
+    "type": "paren_type_root",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "_type",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "path",
     "named": true,
     "fields": {},
@@ -8096,6 +8600,10 @@
         {
           "type": "qualified_path_type",
           "named": true
+        },
+        {
+          "type": "scoped_path",
+          "named": true
         }
       ]
     }
@@ -8110,6 +8618,10 @@
       "types": [
         {
           "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
           "named": true
         }
       ]
@@ -8145,6 +8657,10 @@
         {
           "type": "qualified_path_type",
           "named": true
+        },
+        {
+          "type": "scoped_path",
+          "named": true
         }
       ]
     }
@@ -8163,6 +8679,10 @@
         },
         {
           "type": "path",
+          "named": true
+        },
+        {
+          "type": "scoped_path",
           "named": true
         }
       ]
@@ -8193,6 +8713,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -8230,6 +8754,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       },
@@ -8253,6 +8781,407 @@
           }
         ]
       }
+    }
+  },
+  {
+    "type": "quote_expression",
+    "named": true,
+    "fields": {
+      "body": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "block",
+            "named": true
+          },
+          {
+            "type": "match_arm_list",
+            "named": true
+          },
+          {
+            "type": "msg_variant_list",
+            "named": true
+          },
+          {
+            "type": "quote_items",
+            "named": true
+          },
+          {
+            "type": "quote_members",
+            "named": true
+          },
+          {
+            "type": "quote_param_list",
+            "named": true
+          },
+          {
+            "type": "quote_pattern",
+            "named": true
+          },
+          {
+            "type": "quote_pattern_field_list",
+            "named": true
+          },
+          {
+            "type": "quote_statement_list",
+            "named": true
+          },
+          {
+            "type": "quote_type_list",
+            "named": true
+          },
+          {
+            "type": "quote_uses_list",
+            "named": true
+          },
+          {
+            "type": "quote_where",
+            "named": true
+          },
+          {
+            "type": "record_field_def_list",
+            "named": true
+          },
+          {
+            "type": "recv_arm_list",
+            "named": true
+          },
+          {
+            "type": "variant_def_list",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "quote_items",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "_item",
+          "named": true
+        },
+        {
+          "type": "expression_statement",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "quote_members",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "_item",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
+          "named": true
+        },
+        {
+          "type": "trait_shape_item",
+          "named": true
+        },
+        {
+          "type": "trait_type_item",
+          "named": true
+        },
+        {
+          "type": "trait_uses_item",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "quote_param_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "parameter",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "quote_pattern",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "_pattern",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "quote_pattern_field_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "quote_splice",
+          "named": true
+        },
+        {
+          "type": "record_pattern_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "quote_splice",
+    "named": true,
+    "fields": {
+      "spread": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "..",
+            "named": false
+          }
+        ]
+      },
+      "value": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "Self",
+            "named": false
+          },
+          {
+            "type": "array_expression",
+            "named": true
+          },
+          {
+            "type": "array_repeat_expression",
+            "named": true
+          },
+          {
+            "type": "assignment_expression",
+            "named": true
+          },
+          {
+            "type": "augmented_assignment_expression",
+            "named": true
+          },
+          {
+            "type": "binary_expression",
+            "named": true
+          },
+          {
+            "type": "block",
+            "named": true
+          },
+          {
+            "type": "call_expression",
+            "named": true
+          },
+          {
+            "type": "cast_expression",
+            "named": true
+          },
+          {
+            "type": "closure_expression",
+            "named": true
+          },
+          {
+            "type": "field_expression",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "if_expression",
+            "named": true
+          },
+          {
+            "type": "index_expression",
+            "named": true
+          },
+          {
+            "type": "ingot",
+            "named": false
+          },
+          {
+            "type": "instantiation_expression",
+            "named": true
+          },
+          {
+            "type": "literal",
+            "named": true
+          },
+          {
+            "type": "macro_call_expression",
+            "named": true
+          },
+          {
+            "type": "match_expression",
+            "named": true
+          },
+          {
+            "type": "method_call_expression",
+            "named": true
+          },
+          {
+            "type": "mode_expression",
+            "named": true
+          },
+          {
+            "type": "paren_expression",
+            "named": true
+          },
+          {
+            "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
+            "type": "range_expression",
+            "named": true
+          },
+          {
+            "type": "record_expression",
+            "named": true
+          },
+          {
+            "type": "scoped_path",
+            "named": true
+          },
+          {
+            "type": "self",
+            "named": false
+          },
+          {
+            "type": "super",
+            "named": false
+          },
+          {
+            "type": "try_expression",
+            "named": true
+          },
+          {
+            "type": "tuple_expression",
+            "named": true
+          },
+          {
+            "type": "unary_expression",
+            "named": true
+          },
+          {
+            "type": "unsafe_expression",
+            "named": true
+          },
+          {
+            "type": "with_expression",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "quote_statement_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "_statement",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "quote_type_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "_type",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "quote_uses_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "quote_splice",
+          "named": true
+        },
+        {
+          "type": "uses_param",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "quote_where",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "where_clause",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -8353,6 +9282,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -8494,6 +9431,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -8558,6 +9503,10 @@
           {
             "type": "path",
             "named": true
+          },
+          {
+            "type": "scoped_path",
+            "named": true
           }
         ]
       },
@@ -8583,6 +9532,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -8684,6 +9637,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -8738,6 +9699,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       },
@@ -8773,6 +9738,10 @@
       "types": [
         {
           "type": "attribute_list",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
           "named": true
         },
         {
@@ -8825,7 +9794,15 @@
           "named": true
         },
         {
+          "type": "quote_splice",
+          "named": true
+        },
+        {
           "type": "record_pattern_field",
+          "named": true
+        },
+        {
+          "type": "scoped_path",
           "named": true
         }
       ]
@@ -8841,6 +9818,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -8861,11 +9842,19 @@
       "required": false,
       "types": [
         {
+          "type": "literal_pattern",
+          "named": true
+        },
+        {
           "type": "maybe_mut_pattern",
           "named": true
         },
         {
           "type": "mut_pattern",
+          "named": true
+        },
+        {
+          "type": "or_pattern",
           "named": true
         },
         {
@@ -8889,7 +9878,15 @@
           "named": true
         },
         {
+          "type": "tuple_pattern",
+          "named": true
+        },
+        {
           "type": "var_pattern",
+          "named": true
+        },
+        {
+          "type": "wildcard_pattern",
           "named": true
         }
       ]
@@ -8901,7 +9898,7 @@
     "fields": {
       "body": {
         "multiple": false,
-        "required": true,
+        "required": false,
         "types": [
           {
             "type": "block",
@@ -8940,21 +9937,30 @@
     }
   },
   {
+    "type": "recv_arm_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "quote_splice",
+          "named": true
+        },
+        {
+          "type": "recv_arm",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "recv_arm_pattern",
     "named": true,
     "fields": {
-      "binding": {
-        "multiple": true,
-        "required": false,
-        "types": [
-          {
-            "type": "_pattern",
-            "named": true
-          }
-        ]
-      },
       "name": {
-        "multiple": true,
+        "multiple": false,
         "required": false,
         "types": [
           {
@@ -8973,11 +9979,11 @@
       "required": false,
       "types": [
         {
-          "type": "identifier",
+          "type": "quote_splice",
           "named": true
         },
         {
-          "type": "rest_pattern",
+          "type": "record_pattern_field",
           "named": true
         },
         {
@@ -9108,6 +10114,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -9155,6 +10169,26 @@
     "type": "scoped_path",
     "named": true,
     "fields": {
+      "arguments": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "call_arg_list",
+            "named": true
+          }
+        ]
+      },
+      "callee_type_arguments": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "generic_arg_list",
+            "named": true
+          }
+        ]
+      },
       "name": {
         "multiple": false,
         "required": true,
@@ -9170,6 +10204,10 @@
           {
             "type": "ingot",
             "named": false
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           },
           {
             "type": "self",
@@ -9196,6 +10234,14 @@
           {
             "type": "ingot",
             "named": false
+          },
+          {
+            "type": "paren_type_root",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           },
           {
             "type": "scoped_path",
@@ -9238,6 +10284,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -9308,6 +10358,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       }
@@ -9360,6 +10414,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -9471,6 +10529,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -9545,6 +10611,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       }
@@ -9604,6 +10674,10 @@
           "named": true
         },
         {
+          "type": "quote_splice",
+          "named": true
+        },
+        {
           "type": "trait_const_item",
           "named": true
         },
@@ -9656,6 +10730,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       }
@@ -9685,6 +10763,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -9719,6 +10801,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -9841,6 +10927,14 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -9980,6 +11074,14 @@
           "named": true
         },
         {
+          "type": "quote_expression",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
+          "named": true
+        },
+        {
           "type": "range_expression",
           "named": true
         },
@@ -10100,6 +11202,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       },
@@ -10199,6 +11305,10 @@
         "types": [
           {
             "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           }
         ]
@@ -10316,6 +11426,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -10412,6 +11530,10 @@
         {
           "type": "identifier",
           "named": true
+        },
+        {
+          "type": "quote_splice",
+          "named": true
         }
       ]
     }
@@ -10449,6 +11571,10 @@
       "types": [
         {
           "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
           "named": true
         },
         {
@@ -10511,6 +11637,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       },
@@ -10519,25 +11649,59 @@
         "required": true,
         "types": [
           {
-            "type": "_type",
+            "type": "array_type",
             "named": true
           },
           {
-            "type": "path",
+            "type": "call_type",
+            "named": true
+          },
+          {
+            "type": "if_expression",
+            "named": true
+          },
+          {
+            "type": "match_expression",
+            "named": true
+          },
+          {
+            "type": "mode_type",
+            "named": true
+          },
+          {
+            "type": "never_type",
+            "named": true
+          },
+          {
+            "type": "path_type",
+            "named": true
+          },
+          {
+            "type": "pointer_type",
+            "named": true
+          },
+          {
+            "type": "qualified_path_type",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
+            "type": "self_type",
+            "named": true
+          },
+          {
+            "type": "trait_family_type",
+            "named": true
+          },
+          {
+            "type": "tuple_type",
             "named": true
           }
         ]
       }
-    },
-    "children": {
-      "multiple": false,
-      "required": false,
-      "types": [
-        {
-          "type": "generic_arg_list",
-          "named": true
-        }
-      ]
     }
   },
   {
@@ -10548,6 +11712,10 @@
       "multiple": true,
       "required": false,
       "types": [
+        {
+          "type": "quote_splice",
+          "named": true
+        },
         {
           "type": "uses_param",
           "named": true
@@ -10581,6 +11749,10 @@
           {
             "type": "identifier",
             "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
           }
         ]
       }
@@ -10613,6 +11785,10 @@
       "required": false,
       "types": [
         {
+          "type": "quote_splice",
+          "named": true
+        },
+        {
           "type": "variant_def",
           "named": true
         }
@@ -10642,6 +11818,10 @@
       "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "quote_splice",
+          "named": true
+        },
         {
           "type": "where_const_predicate",
           "named": true
@@ -10743,6 +11923,10 @@
         },
         {
           "type": "qualified_path_expression",
+          "named": true
+        },
+        {
+          "type": "quote_splice",
           "named": true
         },
         {
@@ -10907,6 +12091,10 @@
           },
           {
             "type": "qualified_path_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
             "named": true
           },
           {
@@ -11091,6 +12279,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -11157,6 +12353,22 @@
           "named": true
         }
       ]
+    }
+  },
+  {
+    "type": "with_provider",
+    "named": true,
+    "fields": {
+      "provider": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "_type",
+            "named": true
+          }
+        ]
+      }
     }
   },
   {
@@ -11260,6 +12472,14 @@
             "named": true
           },
           {
+            "type": "quote_expression",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          },
+          {
             "type": "range_expression",
             "named": true
           },
@@ -11321,6 +12541,10 @@
   },
   {
     "type": "#!",
+    "named": false
+  },
+  {
+    "type": "$",
     "named": false
   },
   {
@@ -11548,6 +12772,10 @@
     "named": false
   },
   {
+    "type": "fields",
+    "named": false
+  },
+  {
     "type": "fn",
     "named": false
   },
@@ -11608,6 +12836,10 @@
     "named": false
   },
   {
+    "type": "msg_variants",
+    "named": false
+  },
+  {
     "type": "mut",
     "named": false
   },
@@ -11620,11 +12852,27 @@
     "named": false
   },
   {
+    "type": "params",
+    "named": false
+  },
+  {
+    "type": "pat_fields",
+    "named": false
+  },
+  {
     "type": "pub",
     "named": false
   },
   {
+    "type": "quote",
+    "named": false
+  },
+  {
     "type": "recv",
+    "named": false
+  },
+  {
+    "type": "recv_arms",
     "named": false
   },
   {
@@ -11641,6 +12889,10 @@
   },
   {
     "type": "shape",
+    "named": false
+  },
+  {
+    "type": "stmts",
     "named": false
   },
   {
@@ -11677,6 +12929,10 @@
   },
   {
     "type": "var",
+    "named": false
+  },
+  {
+    "type": "variants",
     "named": false
   },
   {
