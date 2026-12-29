@@ -5387,6 +5387,10 @@
           "named": true
         },
         {
+          "type": "kind_generic_param",
+          "named": true
+        },
+        {
           "type": "shape_generic_param",
           "named": true
         },
@@ -6454,6 +6458,10 @@
       "required": false,
       "types": [
         {
+          "type": "identifier",
+          "named": true
+        },
+        {
           "type": "kind_bound",
           "named": true
         }
@@ -6473,6 +6481,36 @@
           "named": true
         }
       ]
+    }
+  },
+  {
+    "type": "kind_generic_param",
+    "named": true,
+    "fields": {
+      "keyword": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "kind",
+            "named": false
+          }
+        ]
+      },
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "quote_splice",
+            "named": true
+          }
+        ]
+      }
     }
   },
   {
@@ -12696,10 +12734,6 @@
     "named": false
   },
   {
-    "type": "Constraint",
-    "named": false
-  },
-  {
     "type": "Self",
     "named": false
   },
@@ -12810,6 +12844,10 @@
   {
     "type": "integer_literal",
     "named": true
+  },
+  {
+    "type": "kind",
+    "named": false
   },
   {
     "type": "let",
