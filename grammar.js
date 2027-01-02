@@ -662,6 +662,7 @@ module.exports = grammar({
       field('name', $._quoted_name),
       choice(
         seq(field('generate_provider', $.with_provider), $._terminator),
+        seq('=', field('generate_expr', $._expression), $._terminator),
         seq(
           '{',
           optional($.inner_attribute_list),
@@ -2037,8 +2038,8 @@ module.exports = grammar({
       prec(-1, field('value', $._expression)),
     ),
 
-    // Attribute values: literals, identifiers, paths, or call expressions
-    // e.g., `0x01`, `sol("transfer(address,uint256)")`, `std::abi::sol("...")`
+    // Attribute values: literals, identifiers, paths, call expressions, or quote splices
+    // e.g., `0x01`, `sol("transfer(address,uint256)")`, `std::abi::sol("...")`, `${expr}`
     _attribute_value: $ => choice(
       $.identifier,
       $.integer_literal,
@@ -2047,6 +2048,7 @@ module.exports = grammar({
       $.boolean_literal,
       // Function call in attribute: sol("...") or std::abi::sol("...")
       $.attribute_call_expression,
+      $.quote_splice,
     ),
 
     attribute_call_expression: $ => prec(2, seq(

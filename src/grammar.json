@@ -3390,6 +3390,27 @@
               "members": [
                 {
                   "type": "STRING",
+                  "value": "="
+                },
+                {
+                  "type": "FIELD",
+                  "name": "generate_expr",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_expression"
+                  }
+                },
+                {
+                  "type": "SYMBOL",
+                  "name": "_terminator"
+                }
+              ]
+            },
+            {
+              "type": "SEQ",
+              "members": [
+                {
+                  "type": "STRING",
                   "value": "{"
                 },
                 {
@@ -12220,6 +12241,10 @@
         {
           "type": "SYMBOL",
           "name": "attribute_call_expression"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "quote_splice"
         }
       ]
     },
